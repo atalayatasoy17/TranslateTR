@@ -1,0 +1,11 @@
+Metric,Value
+Total Translations,50.0
+Mean Latency (ms),62.32565829879604
+Median Latency (ms),56.67679151520133
+Min Latency (ms),39.377500012051314
+Max Latency (ms),123.91412496799603
+P95 Latency (ms),110.1973561075283
+Average Input Tokens,15.2
+Average Output Tokens,14.8
+Generated Tokens / Second,237.46239356265082
+Translations / Second,16.04475632180073

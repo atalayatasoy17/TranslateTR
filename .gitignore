@@ -1,0 +1,61 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+
+# Python
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Testing
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Datasets
+data/raw/*
+data/interim/*
+data/processed/*
+data/evaluation/*
+
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+!data/evaluation/.gitkeep
+
+# Model artifacts
+artifacts/*
+!artifacts/.gitkeep
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.gguf
+
+# Experiment tracking
+mlruns/
+wandb/
+runs/
+
+# Cache and logs
+.cache/
+logs/
+*.log

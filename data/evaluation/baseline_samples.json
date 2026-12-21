@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1,
+        "category": "Technical Terminology",
+        "source": "Deep learning models are prone to overfitting when trained on small datasets."
+    },
+    {
+        "id": 2,
+        "category": "Technical Terminology",
+        "source": "Machine learning algorithms require high-quality training data."
+    },
+    {
+        "id": 3,
+        "category": "Fluency",
+        "source": "It is worth noting that the performance of the model largely depends on the quality of the training data."
+    },
+    {
+        "id": 4,
+        "category": "Context Awareness",
+        "source": "We trained two different models. The former performed better on the training set, while the latter generalized better to unseen data."
+    },
+    {
+        "id": 5,
+        "category": "Modality",
+        "source": "The proposed method may improve accuracy under certain conditions."
+    },
+    {
+        "id": 6,
+        "category": "Negation",
+        "source": "The model did not outperform the baseline."
+    },
+    {
+        "id": 7,
+        "category": "Numerical Accuracy",
+        "source": "The error rate decreased from 15.7% to 8.3% after 25 epochs."
+    },
+    {
+        "id": 8,
+        "category": "Academic",
+        "source": "The experimental results suggest that further investigation is required."
+    },
+    {
+        "id": 9,
+        "category": "General English",
+        "source": "I was about to leave the house when it started raining."
+    },
+    {
+        "id": 10,
+        "category": "Software Engineering",
+        "source": "The API returns a JSON response containing the authentication token."
+    }
+]

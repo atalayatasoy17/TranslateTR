@@ -1,0 +1,35 @@
+{
+    "experiment_id": "02_nllb",
+    "model_id": "facebook/nllb-200-distilled-600M",
+    "model_type": "m2m_100",
+    "source_language": "eng_Latn",
+    "target_language": "tur_Latn",
+    "total_parameters": 615073792,
+    "trainable_parameters": 615073792,
+    "parameter_memory_mib": 1173.16015625,
+    "initial_memory": {
+        "allocated_mib": 0.0,
+        "reserved_mib": null,
+        "driver_mib": 0.4375
+    },
+    "loaded_memory": {
+        "allocated_mib": 1180.8828125,
+        "reserved_mib": null,
+        "driver_mib": 1192.4375
+    },
+    "vocabulary_size": 256206,
+    "embedding_dimension": 1024,
+    "encoder_layers": 12,
+    "decoder_layers": 12,
+    "device": "mps",
+    "dtype": "torch.float16",
+    "torch_version": "2.16.0",
+    "transformers_version": "5.27.1",
+    "num_beams": 5,
+    "max_length": 512,
+    "benchmark_runs": 5,
+    "warmup_runs": 3,
+    "batch_size": 1,
+    "evaluation_samples": 10,
+    "loading_time_seconds": 155.48634045902872
+}

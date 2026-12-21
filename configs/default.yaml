@@ -1,0 +1,28 @@
+project:
+  name: TranslateTR
+  version: "0.1.0"
+  seed: 42
+
+translation:
+  source_language: en
+  target_language: tr
+
+model:
+  name: null
+  device: auto
+
+inference:
+  max_new_tokens: 512
+  num_beams: 5
+  batch_size: 1
+
+paths:
+  raw_data: data/raw
+  processed_data: data/processed
+  evaluation_data: data/evaluation
+  artifacts: artifacts
+  reports: reports
+
+logging:
+  level: INFO
+  directory: logs

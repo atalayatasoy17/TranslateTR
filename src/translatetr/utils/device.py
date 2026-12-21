@@ -7,7 +7,6 @@ def get_device(device: str = "auto") -> torch.device:
     device = device.lower().strip()
 
     if device == "auto":
-
         if torch.cuda.is_available():
             return torch.device("cuda")
 
@@ -17,14 +16,12 @@ def get_device(device: str = "auto") -> torch.device:
         return torch.device("cpu")
 
     if device == "cuda":
-
         if not torch.cuda.is_available():
             raise RuntimeError("CUDA is not available.")
 
         return torch.device("cuda")
 
     if device == "mps":
-
         if not torch.backends.mps.is_available():
             raise RuntimeError("MPS is not available.")
 
@@ -34,6 +31,5 @@ def get_device(device: str = "auto") -> torch.device:
         return torch.device("cpu")
 
     raise ValueError(
-        f"Unsupported device: {device}. "
-        "Choose from: auto, cuda, mps, cpu."
+        f"Unsupported device: {device}. Choose from: auto, cuda, mps, cpu."
     )

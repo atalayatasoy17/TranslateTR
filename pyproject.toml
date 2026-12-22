@@ -11,6 +11,7 @@ dependencies = [
     "transformers>=5.27.1",
     "sentencepiece>=0.2.3",
     "sacremoses>=0.2.0",
+    "pydantic>=2,<3",
 ]
 
 [dependency-groups]

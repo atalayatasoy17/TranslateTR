@@ -1,0 +1,11 @@
+id,category,source,translation
+1,Technical Terminology,Deep learning models are prone to overfitting when trained on small datasets.,"Derin öğrenme modelleri, küçük veri kümeleri üzerinde eğitildiklerinde aşırı öğrenmeye (overfitting) eğilimlidir."
+2,Technical Terminology,Machine learning algorithms require high-quality training data.,"Makine öğrenimi algoritmaları, yüksek kaliteli eğitim verilerine ihtiyaç duyar."
+3,Fluency,It is worth noting that the performance of the model largely depends on the quality of the training data.,"Modelin performansı, büyük ölçüde eğitim verilerinin kalitesine bağlı olduğunu belirtmek önemlidir."
+4,Context Awareness,"We trained two different models. The former performed better on the training set, while the latter generalized better to unseen data.","İki farklı model geliştirdik. İlk model, eğitim veri setinde daha iyi performans gösterirken, ikinci model ise daha az bilinen verilere daha iyi uyum sağladı."
+5,Modality,The proposed method may improve accuracy under certain conditions.,"Önerilen yöntem, belirli koşullar altında daha doğru sonuçlar elde etmeye yardımcı olabilir."
+6,Negation,The model did not outperform the baseline.,"Bu model, temel performansı aşamadı."
+7,Numerical Accuracy,The error rate decreased from 15.7% to 8.3% after 25 epochs.,"Hata oranı, 25 döngüden sonra 15,7%'den 8,3%'e düşmüştür."
+8,Academic,The experimental results suggest that further investigation is required.,"Deney sonuçları, daha fazla araştırma yapılması gerektiğini göstermektedir."
+9,General English,I was about to leave the house when it started raining.,"Eve çıkmak üzereyken, yağmur başlamıştı."
+10,Software Engineering,The API returns a JSON response containing the authentication token.,"API, kimlik doğrulama token'ını içeren bir JSON yanıtı döndürür."

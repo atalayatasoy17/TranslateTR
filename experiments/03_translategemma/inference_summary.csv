@@ -1,0 +1,12 @@
+Parameter,Value
+total_translations,50.0
+mean_latency_ms,830.8588874910492
+median_latency_ms,764.6617080026772
+p95_latency_ms,1345.2675503242062
+min_latency_ms,441.22074998449534
+max_latency_ms,1364.8655829601921
+avg_input_tokens,89.1
+avg_output_tokens,21.9
+tokens_per_second,26.358266523610997
+translations_per_second,1.203573813863516
+characters_per_second,89.18481960728653

@@ -1,0 +1,37 @@
+{
+    "experiment_id": "03_translategemma",
+    "model_id": "google/translategemma-4b-it",
+    "model_type": "gemma3",
+    "total_parameters": 4300079472,
+    "trainable_parameters": 4300079472,
+    "parameter_memory_mib": 8201.750701904297,
+    "initial_memory": {
+        "allocated_mib": 0.0,
+        "reserved_mib": null,
+        "driver_mib": 0.4375
+    },
+    "loaded_memory": {
+        "allocated_mib": 8246.68994140625,
+        "reserved_mib": null,
+        "driver_mib": 8328.4375
+    },
+    "vocab_size": 262208,
+    "hidden_size": 2560,
+    "hidden_layers": 34,
+    "attention_heads": 8,
+    "kv_heads": 4,
+    "device": "mps",
+    "dtype": "torch.bfloat16",
+    "torch_version": "2.16.0",
+    "transformers_version": "5.27.1",
+    "source_language": "en",
+    "target_language": "tr",
+    "num_beams": 1,
+    "max_new_tokens": 512,
+    "do_sample": false,
+    "batch_size": 1,
+    "benchmark_runs": 5,
+    "warmup_runs": 3,
+    "evaluation_samples": 10,
+    "loading_time_seconds": 692.9353813329944
+}

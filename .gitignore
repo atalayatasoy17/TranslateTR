@@ -1,4 +1,5 @@
 .venv/
+.venv-comet/
 .ipynb_checkpoints/
 __pycache__/
 

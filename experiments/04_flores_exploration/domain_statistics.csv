@@ -1,0 +1,4 @@
+domain,samples,mean_source_words,mean_target_words,mean_source_tokens,mean_target_tokens,mean_token_ratio,outliers,source_unk,target_unk
+wikibooks,301,21.542,16.724,26.668,25.455,0.954,9,3,3
+wikinews,348,20.353,16.02,25.937,25.138,0.971,10,9,3
+wikivoyage,348,21.227,17.48,26.313,25.371,0.969,11,10,6

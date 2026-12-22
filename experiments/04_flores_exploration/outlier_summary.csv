@@ -1,0 +1,7 @@
+,count,percentage
+Total samples,997,100.0
+Character outliers,17,1.71
+Word outliers,18,1.81
+Both outliers,5,0.5
+Total unique outliers,30,3.01
+Within bounds,967,96.99

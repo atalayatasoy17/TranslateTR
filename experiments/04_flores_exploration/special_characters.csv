@@ -1,0 +1,20 @@
+character,unicode,source_tokens,target_tokens,source_unk,target_unk
+-,U+002D,['▁-'],['▁-'],False,False
+–,U+2013,['▁–'],['▁–'],False,False
+—,U+2014,['<unk>'],['<unk>'],True,True
+−,U+2212,"['▁', '<unk>']","['▁', '<unk>']",True,True
+’,U+2019,"['▁', '’']","['▁', '’']",False,False
+“,U+201C,['▁“'],['▁“'],False,False
+”,U+201D,['▁”'],['▁”'],False,False
+…,U+2026,['▁...'],['▁...'],False,False
+€,U+20AC,"['▁', '<unk>']","['▁', '<unk>']",True,True
+±,U+00B1,"['▁', '<unk>']","['▁', '<unk>']",True,True
+≤,U+2264,"['▁', '<unk>']","['▁', '<unk>']",True,True
+≥,U+2265,"['▁', '<unk>']","['▁', '<unk>']",True,True
+≈,U+2248,"['▁', '<unk>']","['▁', '<unk>']",True,True
+×,U+00D7,"['▁', '<unk>']","['▁', '<unk>']",True,True
+→,U+2192,"['▁', '<unk>']","['▁', '<unk>']",True,True
+∑,U+2211,"['▁', '<unk>']","['▁', '<unk>']",True,True
+α,U+03B1,"['▁', '<unk>']","['▁', '<unk>']",True,True
+β,U+03B2,"['▁', '<unk>']","['▁', '<unk>']",True,True
+λ,U+03BB,"['▁', '<unk>']","['▁', '<unk>']",True,True

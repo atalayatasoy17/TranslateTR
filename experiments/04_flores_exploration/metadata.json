@@ -1,0 +1,43 @@
+{
+    "experiment_name": "flores_exploration",
+    "experiment_version": "1.0.0",
+    "created_at": "2026-12-22T13:25:40.218294+00:00",
+    "dataset": {
+        "name": "openlanguagedata/flores_plus",
+        "revision": "678db6d442be1fba659c835c24dffb50e079ce38",
+        "license": "CC-BY-SA-4.0",
+        "split": "dev",
+        "source_language": "eng_Latn",
+        "target_language": "tur_Latn",
+        "total_samples": 997
+    },
+    "tokenizer": {
+        "model_name": "Helsinki-NLP/opus-mt-tc-big-en-tr",
+        "type": "MarianTokenizer",
+        "vocabulary_size": 57060,
+        "max_length": 512
+    },
+    "sampling": {
+        "method": "stratified_by_domain",
+        "random_seed": 42,
+        "sample_size": 50,
+        "domain_counts": {
+            "wikibooks": 15,
+            "wikinews": 18,
+            "wikivoyage": 17
+        }
+    },
+    "outlier_detection": {
+        "method": "IQR",
+        "multiplier": 1.5,
+        "total_outliers": 30,
+        "removed_samples": 0
+    },
+    "environment": {
+        "python": "3.12.16",
+        "datasets": "5.2.0",
+        "transformers": "5.27.1",
+        "pandas": "3.1.2",
+        "numpy": "2.5.5"
+    }
+}

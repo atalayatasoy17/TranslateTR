@@ -1,4 +1,4 @@
-version: "1.0.0"
+version: "1.1.0"
 
 languages:
   source: en
@@ -91,3 +91,64 @@ domains:
       "server": "sunucu"
 
     contextual: {}
+
+aliases:
+  "epoch":
+    - "epochs"
+
+  "dataset":
+    - "datasets"
+
+  "neural network":
+    - "neural networks"
+
+  "learning rate":
+    - "learning rates"
+
+  "loss function":
+    - "loss functions"
+
+  "batch size":
+    - "batch sizes"
+
+  "embedding":
+    - "embeddings"
+
+  "Transformer":
+    - "Transformers"
+
+  "fine-tuning":
+    - "fine tuning"
+    - "finetuning"
+
+  "pre-trained model":
+    - "pre-trained models"
+    - "pretrained model"
+    - "pretrained models"
+
+  "feature":
+    - "features"
+
+  "outlier":
+    - "outliers"
+
+  "API":
+    - "APIs"
+
+  "token":
+    - "tokens"
+
+  "framework":
+    - "frameworks"
+
+  "library":
+    - "libraries"
+
+  "database":
+    - "databases"
+
+  "repository":
+    - "repositories"
+
+  "server":
+    - "servers"

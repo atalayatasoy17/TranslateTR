@@ -122,6 +122,11 @@ class TerminologyGlossary(BaseModel):
 
     domains: dict[Term, DomainTerminology] = Field(min_length=1)
 
+    aliases: dict[
+        Term,
+        Annotated[list[Term], Field(min_length=1)],
+    ] = Field(default_factory=dict)
+
     @property
     def total_terms(self) -> int:
         """Return the total number of terminology entries."""
@@ -131,11 +136,24 @@ class TerminologyGlossary(BaseModel):
             for domain in self.domains.values()
         )
 
+    @property
+    def total_aliases(self) -> int:
+        """Return the total number of alternative term forms."""
+
+        return sum(len(variants) for variants in self.aliases.values())
+
     @model_validator(mode="after")
     def validate_term_uniqueness(self) -> Self:
-        """Prevent duplicate terms and conflicting terminology policies."""
+        """Validate canonical terms and their aliases."""
 
         seen_terms: dict[str, tuple[str, str]] = {}
+        canonical_terms: set[str] = set()
+
+        def normalize(term: str) -> str:
+            if self.settings.case_sensitive_matching:
+                return term
+
+            return term.casefold()
 
         for domain_name, domain in self.domains.items():
             policies = {
@@ -146,11 +164,7 @@ class TerminologyGlossary(BaseModel):
 
             for policy, terms in policies.items():
                 for term in terms:
-                    normalized = (
-                        term
-                        if self.settings.case_sensitive_matching
-                        else term.casefold()
-                    )
+                    normalized = normalize(term)
 
                     if normalized in seen_terms:
                         previous_domain, previous_policy = seen_terms[normalized]
@@ -161,10 +175,29 @@ class TerminologyGlossary(BaseModel):
                             f"and {domain_name}.{policy}"
                         )
 
+                    canonical_terms.add(term)
+
                     seen_terms[normalized] = (
                         domain_name,
                         policy,
                     )
+
+        for canonical, variants in self.aliases.items():
+            if canonical not in canonical_terms:
+                raise ValueError(f"Unknown canonical term '{canonical}'.")
+
+            for alias in variants:
+                normalized = normalize(alias)
+
+                if normalized in seen_terms:
+                    raise ValueError(
+                        f"Duplicate or conflicting alias '{alias}' for '{canonical}'."
+                    )
+
+                seen_terms[normalized] = (
+                    canonical,
+                    "alias",
+                )
 
         return self
 
@@ -205,7 +238,7 @@ class TerminologyMatcher:
         self.patterns = self._compile_patterns()
 
     def _compile_patterns(self) -> list:
-        """Compile regular expressions for glossary terms."""
+        """Compile canonical terms and their aliases into regex patterns."""
 
         patterns = []
 
@@ -222,7 +255,20 @@ class TerminologyMatcher:
 
             for policy, terms in policies.items():
                 for term in terms:
-                    pattern = re.escape(term)
+                    aliases = self.glossary.aliases.get(term, [])
+
+                    variants = [term, *aliases]
+
+                    variants.sort(
+                        key=len,
+                        reverse=True,
+                    )
+
+                    escaped_variants = [re.escape(variant) for variant in variants]
+
+                    alternatives = "|".join(escaped_variants)
+
+                    pattern = f"(?:{alternatives})"
 
                     if settings.match_whole_terms:
                         pattern = rf"(?<!\w){pattern}(?!\w)"

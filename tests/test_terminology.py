@@ -281,3 +281,134 @@ def test_disable_longest_match(glossary_data):
         "Feature",
         "Feature engineering",
     }
+
+
+def test_total_aliases(glossary):
+    expected = sum(len(variants) for variants in glossary.aliases.values())
+
+    assert glossary.total_aliases == expected
+    assert glossary.total_aliases >= 22
+
+
+@pytest.mark.parametrize(
+    ("text", "expected_term", "expected_policy"),
+    [
+        ("epochs", "epoch", "preserve"),
+        ("datasets", "dataset", "translate"),
+        ("Neural networks", "neural network", "translate"),
+        ("APIs", "API", "preserve"),
+        ("tokens", "token", "preserve"),
+        ("Fine tuning", "fine-tuning", "preserve"),
+        ("Finetuning", "fine-tuning", "preserve"),
+        ("learning rates", "learning rate", "preserve"),
+        ("loss functions", "loss function", "preserve"),
+        ("libraries", "library", "translate"),
+        ("repositories", "repository", "preserve"),
+        ("pretrained models", "pre-trained model", "translate"),
+        ("Transformers", "Transformer", "preserve"),
+    ],
+)
+def test_alias_matching(
+    matcher,
+    text,
+    expected_term,
+    expected_policy,
+):
+    matches = matcher.find_matches(text)
+
+    assert len(matches) == 1
+
+    match = matches[0]
+
+    assert match.term == expected_term
+    assert match.matched_text == text
+    assert match.policy == expected_policy
+    assert match.start == 0
+    assert match.end == len(text)
+
+
+def test_unknown_canonical_term(glossary_data):
+    glossary_data["aliases"]["unknown_term"] = ["unknown_terms"]
+
+    with pytest.raises(
+        ValidationError,
+        match="Unknown canonical term",
+    ):
+        TerminologyGlossary.model_validate(glossary_data)
+
+
+def test_duplicate_alias(glossary_data):
+    glossary_data["aliases"]["epoch"].append("epochs")
+
+    with pytest.raises(
+        ValidationError,
+        match="Duplicate or conflicting alias",
+    ):
+        TerminologyGlossary.model_validate(glossary_data)
+
+
+def test_alias_conflicts_with_canonical_term(glossary_data):
+    glossary_data["aliases"]["epoch"].append("dataset")
+
+    with pytest.raises(
+        ValidationError,
+        match="Duplicate or conflicting alias",
+    ):
+        TerminologyGlossary.model_validate(glossary_data)
+
+
+def test_alias_conflicts_with_another_alias(glossary_data):
+    glossary_data["aliases"]["epoch"].append("datasets")
+
+    with pytest.raises(
+        ValidationError,
+        match="Duplicate or conflicting alias",
+    ):
+        TerminologyGlossary.model_validate(glossary_data)
+
+
+def test_case_insensitive_alias_conflict(glossary_data):
+    glossary_data["aliases"]["epoch"].append("EPOCHS")
+
+    with pytest.raises(
+        ValidationError,
+        match="Duplicate or conflicting alias",
+    ):
+        TerminologyGlossary.model_validate(glossary_data)
+
+
+def test_alias_protected_term_extraction(matcher):
+    text = "The model was trained for 20 epochs."
+
+    assert matcher.extract_protected_terms(text) == ["epoch"]
+
+
+def test_alias_deduplication(matcher):
+    text = "Each epoch was compared with previous epochs."
+
+    assert matcher.extract_protected_terms(text) == ["epoch"]
+
+
+def test_multiple_alias_extraction(matcher):
+    text = "The APIs return authentication tokens."
+
+    assert matcher.extract_protected_terms(text) == [
+        "API",
+        "token",
+    ]
+
+
+def test_translated_alias_exclusion(matcher):
+    text = "Neural networks require large datasets."
+
+    assert matcher.extract_protected_terms(text) == []
+
+
+def test_all_registered_aliases(glossary, matcher):
+    for canonical, aliases in glossary.aliases.items():
+        for alias in aliases:
+            matches = matcher.find_matches(alias)
+
+            assert len(matches) == 1, alias
+            assert matches[0].term == canonical
+            assert matches[0].matched_text == alias

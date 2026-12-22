@@ -1,7 +1,13 @@
 import re
+from functools import lru_cache
 from typing import Literal, Self
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
+
+from translatetr.preprocessing.terminology import (
+    TerminologyMatcher,
+    load_glossary,
+)
 
 type Category = Literal[
     "machine_learning",
@@ -33,7 +39,15 @@ type Tag = Literal[
     "idiomatic_expression",
     "long_sentence",
     "multi_sentence",
+    "mathematical_symbols",
 ]
+
+
+@lru_cache(maxsize=1)
+def get_terminology_matcher() -> TerminologyMatcher:
+    """Return a cached terminology matcher."""
+
+    return TerminologyMatcher(load_glossary())
 
 
 class EvaluationSample(BaseModel):
@@ -88,12 +102,25 @@ class EvaluationSample(BaseModel):
 
     @model_validator(mode="after")
     def validate_terms_in_source(self) -> Self:
-        """Ensure protected terms exist in the source text."""
+        """Validate protected terms including glossary aliases."""
+
+        detected_terms: set[str] | None = None
 
         for term in self.protected_terms:
             pattern = rf"(?<!\w){re.escape(term)}(?!\w)"
 
-            if not re.search(pattern, self.source, flags=re.IGNORECASE):
+            if re.search(pattern, self.source, flags=re.IGNORECASE):
+                continue
+
+            if detected_terms is None:
+                matcher = get_terminology_matcher()
+
+                detected_terms = {
+                    matched_term.casefold()
+                    for matched_term in matcher.extract_protected_terms(self.source)
+                }
+
+            if term.casefold() not in detected_terms:
                 raise ValueError(
                     f"Protected term '{term}' was not found in the source text."
                 )

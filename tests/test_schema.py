@@ -193,3 +193,53 @@ def test_json_round_trip(valid_sample):
     restored = EvaluationSample.model_validate_json(serialized)
 
     assert restored == sample
+
+
+def test_protected_term_alias(valid_sample):
+    valid_sample["source"] = "The model was trained for 20 epochs."
+
+    valid_sample["reference"] = "Model 20 epoch boyunca eğitildi."
+
+    valid_sample["protected_terms"] = ["epoch"]
+
+    sample = EvaluationSample(**valid_sample)
+
+    assert sample.protected_terms == ["epoch"]
+
+
+def test_multiple_protected_aliases(valid_sample):
+    valid_sample["source"] = "The APIs return authentication tokens."
+
+    valid_sample["reference"] = "API'ler kimlik doğrulama token'larını döndürür."
+
+    valid_sample["protected_terms"] = ["API", "token"]
+
+    sample = EvaluationSample(**valid_sample)
+
+    assert sample.protected_terms == ["API", "token"]
+
+
+def test_missing_alias_rejection(valid_sample):
+    valid_sample["source"] = "The model was trained."
+
+    valid_sample["protected_terms"] = ["epoch"]
+
+    with pytest.raises(
+        ValidationError,
+        match="was not found",
+    ):
+        EvaluationSample(**valid_sample)
+
+
+def test_mathematical_symbols_tag(valid_sample):
+    valid_sample["source"] = "Accuracy was ≥ 95%."
+    valid_sample["reference"] = "Doğruluk ≥ %95 idi."
+    valid_sample["protected_terms"] = []
+    valid_sample["tags"] = [
+        "mathematical_symbols",
+        "numerical_accuracy",
+    ]
+
+    sample = EvaluationSample(**valid_sample)
+
+    assert "mathematical_symbols" in sample.tags

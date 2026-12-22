@@ -1,0 +1,93 @@
+version: "1.0.0"
+
+languages:
+  source: en
+  target: tr
+
+settings:
+  case_sensitive_matching: false
+  preserve_acronyms: true
+  match_whole_terms: true
+  prefer_longest_match: true
+  capitalization: sentence
+  suffix_strategy: prefer_turkish_construction
+
+domains:
+
+  machine_learning:
+
+    preserve:
+      - "machine learning"
+      - "deep learning"
+      - "Transformer"
+      - "overfitting"
+      - "underfitting"
+      - "fine-tuning"
+      - "learning rate"
+      - "loss function"
+      - "gradient descent"
+      - "backpropagation"
+      - "batch size"
+      - "epoch"
+      - "dropout"
+      - "embedding"
+      - "tokenization"
+
+    translate:
+      "artificial intelligence": "yapay zekâ"
+      "neural network": "sinir ağı"
+      "pre-trained model": "önceden eğitilmiş model"
+      "inference": "çıkarım"
+
+    contextual:
+      "attention mechanism":
+        - "attention mekanizması"
+        - "dikkat mekanizması"
+
+  data_science:
+
+    preserve:
+      - "feature engineering"
+      - "precision"
+      - "recall"
+      - "F1-score"
+      - "data leakage"
+
+    translate:
+      "dataset": "veri kümesi"
+      "training data": "eğitim verisi"
+      "validation set": "doğrulama kümesi"
+      "accuracy": "doğruluk"
+      "regression": "regresyon"
+      "classification": "sınıflandırma"
+      "clustering": "kümeleme"
+      "standard deviation": "standart sapma"
+      "outlier": "aykırı değer"
+
+    contextual:
+      "feature":
+        - "özellik"
+        - "öznitelik"
+
+  software_engineering:
+
+    preserve:
+      - "API"
+      - "backend"
+      - "frontend"
+      - "framework"
+      - "deployment"
+      - "token"
+      - "repository"
+
+    translate:
+      "library": "kütüphane"
+      "database": "veri tabanı"
+      "authentication": "kimlik doğrulama"
+      "authorization": "yetkilendirme"
+      "source code": "kaynak kod"
+      "debugging": "hata ayıklama"
+      "cloud computing": "bulut bilişim"
+      "server": "sunucu"
+
+    contextual: {}

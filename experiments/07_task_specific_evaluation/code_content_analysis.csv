@@ -1,0 +1,5 @@
+id,code_content,prediction,content_preserved
+TR-0021,pip install -r requirements.txt,Gerekli kütüphaneleri pip install -r requirements.txt çalıştırarak yükleyebilirsiniz.,True
+TR-0023,/api/users,"Ön uç, /api/users adresine bir GET isteği gönderir. Arka uç daha sonra istenen kayıtları veritabanından alır ve JSON olarak döndürür.",True
+TR-0025,get_user_by_id(),"get_user_by_id(), None değerini gönderirse, API HTTP 500 ile sonuçlanan işlenmemiş bir istisnayı yükseltmek yerine HTTP 404 ile yanıt vermelidir.",True
+TR-0025,None,"get_user_by_id(), None değerini gönderirse, API HTTP 500 ile sonuçlanan işlenmemiş bir istisnayı yükseltmek yerine HTTP 404 ile yanıt vermelidir.",True

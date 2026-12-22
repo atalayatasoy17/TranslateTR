@@ -1,0 +1,4 @@
+difficulty,samples,applicable,terminology_errors,numerical_errors,symbol_errors,code_errors,samples_with_errors,error_rate,applicable_error_rate
+easy,10,5,4,0,0,0,4,40.0,80.0
+medium,25,15,12,0,0,1,13,52.0,86.66666666666667
+hard,15,8,5,0,2,2,7,46.666666666666664,87.5

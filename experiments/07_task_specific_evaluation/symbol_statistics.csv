@@ -1,0 +1,5 @@
+symbol,unicode,expected,preserved,missing,preservation_rate
+α,U+03B1,1,0,1,0.0
+=,U+003D,1,1,0,100.0
+≥,U+2265,1,0,1,0.0
+<,U+003C,1,0,1,0.0

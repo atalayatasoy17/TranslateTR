@@ -1,0 +1,37 @@
+{
+    "experiment": "07_task_specific_evaluation",
+    "created_at": "2026-12-22T17:12:00.067425+00:00",
+    "model": "Helsinki-NLP/opus-mt-tc-big-en-tr",
+    "dataset": {
+        "name": "TranslateTR Custom Development Dataset",
+        "version": "1.0.0",
+        "samples": 50
+    },
+    "glossary": {
+        "version": "1.1.0",
+        "total_terms": 50,
+        "total_aliases": 22
+    },
+    "metrics": {
+        "terminology_preservation_rate": 6.896551724137931,
+        "numerical_preservation_rate": 100.0,
+        "numerical_exact_match_rate": 100.0,
+        "mathematical_symbol_preservation_rate": 25.0,
+        "symbol_exact_match_rate": 0.0,
+        "code_preservation_rate": 0.0,
+        "code_exact_match_rate": 0.0,
+        "code_content_preservation_rate": 100.0
+    },
+    "error_analysis": {
+        "applicable_samples": 28,
+        "samples_with_errors": 24,
+        "applicable_error_rate": 85.71428571428571,
+        "comet_threshold": 0.9,
+        "high_comet_with_errors": 12
+    },
+    "environment": {
+        "python": "3.12.16",
+        "pandas": "3.1.2",
+        "numpy": "2.5.5"
+    }
+}

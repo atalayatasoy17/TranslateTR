@@ -1,0 +1,730 @@
+[
+    {
+        "id":"TR-0001",
+        "category":"machine_learning",
+        "difficulty":"easy",
+        "source":"The neural network uses dropout to reduce overfitting.",
+        "reference":"Sinir ağı, overfitting sorununu azaltmak için dropout kullanır.",
+        "prediction":"Sinir ağı, fazla takılmayı azaltmak için bırakma kullanır.",
+        "BLEU":22.9574884666,
+        "chrF":43.4936936359,
+        "chrF++":46.9403388086,
+        "COMET":0.6387013197,
+        "missing_terms":[
+            "dropout",
+            "overfitting"
+        ],
+        "missing_symbols":[
+
+        ],
+        "extra_symbols":[
+
+        ],
+        "missing_code":[
+
+        ],
+        "extra_code":[
+
+        ],
+        "number_missing":0,
+        "number_extra":0,
+        "error_type_count":1
+    },
+    {
+        "id":"TR-0002",
+        "category":"machine_learning",
+        "difficulty":"easy",
+        "source":"Machine learning algorithms can identify patterns in large datasets.",
+        "reference":"Machine learning algoritmaları, büyük veri kümelerindeki örüntüleri tespit edebilir.",
+        "prediction":"Makine öğrenme algoritmaları, büyük veri kümelerindeki kalıpları tanımlayabilir.",
+        "BLEU":37.2009080384,
+        "chrF":55.777354238,
+        "chrF++":53.8844252235,
+        "COMET":0.9189113379,
+        "missing_terms":[
+            "machine learning"
+        ],
+        "missing_symbols":[
+
+        ],
+        "extra_symbols":[
+
+        ],
+        "missing_code":[
+
+        ],
+        "extra_code":[
+
+        ],
+        "number_missing":0,
+        "number_extra":0,
+        "error_type_count":1
+    },
+    {
+        "id":"TR-0003",
+        "category":"machine_learning",
+        "difficulty":"easy",
+        "source":"The learning rate controls the size of each update.",
+        "reference":"Learning rate, her güncellemenin büyüklüğünü belirler.",
+        "prediction":"Öğrenme oranı her güncellemenin boyutunu kontrol eder.",
+        "BLEU":12.2230755609,
+        "chrF":39.1221963334,
+        "chrF++":35.8152499459,
+        "COMET":0.8947683573,
+        "missing_terms":[
+            "learning rate"
+        ],
+        "missing_symbols":[
+
+        ],
+        "extra_symbols":[
+
+        ],
+        "missing_code":[
+
+        ],
+        "extra_code":[
+
+        ],
+        "number_missing":0,
+        "number_extra":0,
+        "error_type_count":1
+    },
+    {
+        "id":"TR-0004",
+        "category":"machine_learning",
+        "difficulty":"medium",
+        "source":"Reducing the learning rate may improve model stability, but it can also increase training time.",
+        "reference":"Learning rate değerini düşürmek modelin kararlılığını artırabilir ancak eğitim süresini de uzatabilir.",
+        "prediction":"Öğrenme hızının azaltılması model istikrarını artırabilir, ancak aynı zamanda eğitim süresini de artırabilir.",
+        "BLEU":11.6332708423,
+        "chrF":46.4851172451,
+        "chrF++":42.4838658403,
+        "COMET":0.9229403138,
+        "missing_terms":[
+            "learning rate"
+        ],
+        "missing_symbols":[
+
+        ],
+        "extra_symbols":[
+
+        ],
+        "missing_code":[
+
+        ],
+        "extra_code":[
+
+        ],
+        "number_missing":0,
+        "number_extra":0,
+        "error_type_count":1
+    },
+    {
+        "id":"TR-0005",
+        "category":"machine_learning",
+        "difficulty":"medium",
+        "source":"Increasing the batch size did not improve the accuracy of the model.",
+        "reference":"Batch size değerini artırmak modelin doğruluğunu artırmadı.",
+        "prediction":"Parti boyutunun arttırılması modelin doğruluğunu artırmadı.",
+        "BLEU":35.6402646335,
+        "chrF":56.5595004359,
+        "chrF++":54.3838027681,
+        "COMET":0.850212276,
+        "missing_terms":[
+            "batch size"
+        ],
+        "missing_symbols":[
+
+        ],
+        "extra_symbols":[
+
+        ],
+        "missing_code":[
+
+        ],
+        "extra_code":[
+
+        ],
+        "number_missing":0,
+        "number_extra":0,
+        "error_type_count":1
+    },
+    {
+        "id":"TR-0006",
+        "category":"machine_learning",
+        "difficulty":"medium",
+        "source":"After 20 epochs, the training loss decreased from 0.85 to 0.12.",
+        "reference":"20 epoch sonunda eğitim kaybı 0,85'ten 0,12'ye düştü.",
+        "prediction":"20 dönemden sonra eğitim kaybı 0,85'ten 0,12'ye düştü.",
+        "BLEU":61.0473583581,
+        "chrF":74.1170755901,
+        "chrF++":73.1236379505,
+        "COMET":0.9136295319,
+        "missing_terms":[
+            "epoch"
+        ],
+        "missing_symbols":[
+
+        ],
+        "extra_symbols":[
+
+        ],
+        "missing_code":[
+
+        ],
+        "extra_code":[
+
+        ],
+        "number_missing":0,
+        "number_extra":0,
+        "error_type_count":1
+    },
+    {
+        "id":"TR-0007",
+        "category":"machine_learning",
+        "difficulty":"medium",
+        "source":"Fine-tuning a pre-trained model requires less computational power than training it from scratch.",
+        "reference":"Önceden eğitilmiş bir modele fine-tuning uygulamak, modeli sıfırdan eğitmeye göre daha az hesaplama gücü gerektirir.",
+        "prediction":"Önceden eğitilmiş bir modelin ince ayarlanması, sıfırdan eğitmekten daha az hesaplama gücü gerektirir.",
+        "BLEU":37.9230790969,
+        "chrF":66.7895420224,
+        "chrF++":63.9842981382,
+        "COMET":0.8995540142,
+        "missing_terms":[
+            "fine-tuning"
+        ],
+        "missing_symbols":[
+
+        ],
+        "extra_symbols":[
+
+        ],
+        "missing_code":[
+
+        ],
+        "extra_code":[
+
+        ],
+        "number_missing":0,
+        "number_extra":0,
+        "error_type_count":1
+    },
+    {
+        "id":"TR-0009",
+        "category":"machine_learning",
+        "difficulty":"medium",
+        "source":"Gradient descent updates the model parameters to minimize the loss function.",
+        "reference":"Gradient descent, loss function değerini en aza indirmek için model parametrelerini günceller.",
+        "prediction":"Gradyan iniş, kayıp fonksiyonunu en aza indirmek için model parametrelerini günceller.",
+        "BLEU":53.3431751081,
+        "chrF":62.2016664652,
+        "chrF++":61.6397160986,
+        "COMET":0.8449877501,
+        "missing_terms":[
+            "gradient descent",
+            "loss function"
+        ],
+        "missing_symbols":[
+
+        ],
+        "extra_symbols":[
+
+        ],
+        "missing_code":[
+
+        ],
+        "extra_code":[
+
+        ],
+        "number_missing":0,
+        "number_extra":0,
+        "error_type_count":1
+    },
+    {
+        "id":"TR-0010",
+        "category":"machine_learning",
+        "difficulty":"medium",
+        "source":"Deep learning does not always outperform traditional machine learning methods.",
+        "reference":"Deep learning, geleneksel machine learning yöntemlerinden her zaman daha iyi performans göstermez.",
+        "prediction":"Derin öğrenme her zaman geleneksel makine öğrenimi yöntemlerinden daha iyi performans göstermez.",
+        "BLEU":32.7947520972,
+        "chrF":65.7512131658,
+        "chrF++":62.3528577291,
+        "COMET":0.9264552593,
+        "missing_terms":[
+            "deep learning",
+            "machine learning"
+        ],
+        "missing_symbols":[
+
+        ],
+        "extra_symbols":[
+
+        ],
+        "missing_code":[
+
+        ],
+        "extra_code":[
+
+        ],
+        "number_missing":0,
+        "number_extra":0,
+        "error_type_count":1
+    },
+    {
+        "id":"TR-0011",
+        "category":"machine_learning",
+        "difficulty":"hard",
+        "source":"Although the first model achieved higher accuracy on the training data, the second demonstrated better generalization. This suggests that the former may have suffered from overfitting.",
+        "reference":"İlk model eğitim verilerinde daha yüksek doğruluk elde etmesine rağmen ikinci model daha iyi genelleme yaptı. Bu durum, ilk modelde overfitting sorunu yaşanmış olabileceğine işaret ediyor.",
+        "prediction":"İlk model eğitim verileri üzerinde daha yüksek doğruluk elde etmesine rağmen, ikincisi daha iyi genelleme gösterdi. Bu, birincisinin aşırı uyumdan muzdarip olabileceğini düşündürmektedir.",
+        "BLEU":26.7027549141,
+        "chrF":59.4266837138,
+        "chrF++":56.1025264004,
+        "COMET":0.867185533,
+        "missing_terms":[
+            "overfitting"
+        ],
+        "missing_symbols":[
+
+        ],
+        "extra_symbols":[
+
+        ],
+        "missing_code":[
+
+        ],
+        "extra_code":[
+
+        ],
+        "number_missing":0,
+        "number_extra":0,
+        "error_type_count":1
+    },
+    {
+        "id":"TR-0012",
+        "category":"machine_learning",
+        "difficulty":"hard",
+        "source":"When the learning rate was set to α = 0.001, the model achieved an accuracy of ≥ 95% without increasing inference latency.",
+        "reference":"Learning rate değeri α = 0,001 olarak ayarlandığında model, çıkarım gecikmesi artmadan ≥ %95 doğruluk elde etti.",
+        "prediction":"Öğrenme oranı  = 0.001 olarak ayarlandığında, model çıkarım gecikmesini artırmadan % 95 doğruluk elde etti.",
+        "BLEU":29.3961993065,
+        "chrF":65.3782391112,
+        "chrF++":60.8635803168,
+        "COMET":0.9235155582,
+        "missing_terms":[
+            "learning rate"
+        ],
+        "missing_symbols":[
+            "α",
+            "≥"
+        ],
+        "extra_symbols":[
+
+        ],
+        "missing_code":[
+
+        ],
+        "extra_code":[
+
+        ],
+        "number_missing":0,
+        "number_extra":0,
+        "error_type_count":2
+    },
+    {
+        "id":"TR-0013",
+        "category":"machine_learning",
+        "difficulty":"hard",
+        "source":"The researchers applied dropout during training. However, they disabled it during inference to ensure consistent predictions.",
+        "reference":"Araştırmacılar eğitim sırasında dropout kullandı. Ancak tutarlı tahminler elde etmek için çıkarım sırasında bu yöntemi devre dışı bıraktılar.",
+        "prediction":"Araştırmacılar eğitim sırasında bırakma uyguladılar. Bununla birlikte, tutarlı tahminler sağlamak için çıkarım sırasında devre dışı bıraktılar.",
+        "BLEU":24.5339217528,
+        "chrF":67.458880289,
+        "chrF++":64.1327487109,
+        "COMET":0.7273805737,
+        "missing_terms":[
+            "dropout"
+        ],
+        "missing_symbols":[
+
+        ],
+        "extra_symbols":[
+
+        ],
+        "missing_code":[
+
+        ],
+        "extra_code":[
+
+        ],
+        "number_missing":0,
+        "number_extra":0,
+        "error_type_count":1
+    },
+    {
+        "id":"TR-0015",
+        "category":"machine_learning",
+        "difficulty":"hard",
+        "source":"Fine-tuning improved accuracy by 3.2 percentage points, from 89.4% to 92.6%, while reducing inference latency by approximately 18%.",
+        "reference":"Fine-tuning, doğruluğu 3,2 yüzde puan artırarak %89,4'ten %92,6'ya çıkardı ve çıkarım gecikmesini yaklaşık %18 azalttı.",
+        "prediction":"İnce ayar, yüzde 3,2 puan, yüzde 89,4'ten yüzde 92.6'ya kadar doğruluk artışı sağlarken, çıkarım gecikmesini yaklaşık yüzde 18 oranında azalttı.",
+        "BLEU":8.968622052,
+        "chrF":49.4646525454,
+        "chrF++":45.6030857896,
+        "COMET":0.8902233839,
+        "missing_terms":[
+            "fine-tuning"
+        ],
+        "missing_symbols":[
+
+        ],
+        "extra_symbols":[
+
+        ],
+        "missing_code":[
+
+        ],
+        "extra_code":[
+
+        ],
+        "number_missing":0,
+        "number_extra":0,
+        "error_type_count":1
+    },
+    {
+        "id":"TR-0016",
+        "category":"software_engineering",
+        "difficulty":"easy",
+        "source":"The backend processes requests from the frontend.",
+        "reference":"Backend, frontend tarafından gönderilen istekleri işler.",
+        "prediction":"Arka uç, ön uçtan gelen istekleri işler.",
+        "BLEU":19.0708280818,
+        "chrF":39.9231635044,
+        "chrF++":39.8061699033,
+        "COMET":0.6872167587,
+        "missing_terms":[
+            "backend",
+            "frontend"
+        ],
+        "missing_symbols":[
+
+        ],
+        "extra_symbols":[
+
+        ],
+        "missing_code":[
+
+        ],
+        "extra_code":[
+
+        ],
+        "number_missing":0,
+        "number_extra":0,
+        "error_type_count":1
+    },
+    {
+        "id":"TR-0018",
+        "category":"software_engineering",
+        "difficulty":"medium",
+        "source":"The API requires a valid authentication token to access protected resources.",
+        "reference":"API, korumalı kaynaklara erişim için geçerli bir kimlik doğrulama token'ı gerektirir.",
+        "prediction":"API, korunan kaynaklara erişmek için geçerli bir kimlik doğrulama belirteci gerektirir.",
+        "BLEU":38.0580300167,
+        "chrF":72.9183885091,
+        "chrF++":70.5556434537,
+        "COMET":0.9218610525,
+        "missing_terms":[
+            "token"
+        ],
+        "missing_symbols":[
+
+        ],
+        "extra_symbols":[
+
+        ],
+        "missing_code":[
+
+        ],
+        "extra_code":[
+
+        ],
+        "number_missing":0,
+        "number_extra":0,
+        "error_type_count":1
+    },
+    {
+        "id":"TR-0019",
+        "category":"software_engineering",
+        "difficulty":"medium",
+        "source":"The deployment failed because the server could not connect to the database.",
+        "reference":"Sunucu veri tabanına bağlanamadığı için deployment başarısız oldu.",
+        "prediction":"Sunucu veri tabanına bağlanamadığı için dağıtım başarısız oldu.",
+        "BLEU":59.6949179202,
+        "chrF":80.9599870277,
+        "chrF++":81.2132086465,
+        "COMET":0.9463574886,
+        "missing_terms":[
+            "deployment"
+        ],
+        "missing_symbols":[
+
+        ],
+        "extra_symbols":[
+
+        ],
+        "missing_code":[
+
+        ],
+        "extra_code":[
+
+        ],
+        "number_missing":0,
+        "number_extra":0,
+        "error_type_count":1
+    },
+    {
+        "id":"TR-0021",
+        "category":"software_engineering",
+        "difficulty":"medium",
+        "source":"You can install the required libraries by running `pip install -r requirements.txt`.",
+        "reference":"Gerekli kütüphaneleri `pip install -r requirements.txt` komutunu çalıştırarak kurabilirsiniz.",
+        "prediction":"Gerekli kütüphaneleri pip install -r requirements.txt çalıştırarak yükleyebilirsiniz.",
+        "BLEU":41.8030412918,
+        "chrF":75.2710503019,
+        "chrF++":71.0662755487,
+        "COMET":0.9145994186,
+        "missing_terms":[
+
+        ],
+        "missing_symbols":[
+
+        ],
+        "extra_symbols":[
+
+        ],
+        "missing_code":[
+            "`pip install -r requirements.txt`"
+        ],
+        "extra_code":[
+
+        ],
+        "number_missing":0,
+        "number_extra":0,
+        "error_type_count":1
+    },
+    {
+        "id":"TR-0022",
+        "category":"software_engineering",
+        "difficulty":"medium",
+        "source":"Updating the framework may introduce compatibility issues with older libraries.",
+        "reference":"Framework güncellemesi, eski kütüphanelerle uyumluluk sorunlarına yol açabilir.",
+        "prediction":"Çerçeveyi güncellemek, eski kütüphanelerle uyumluluk sorunlarını ortaya çıkarabilir.",
+        "BLEU":27.7761903401,
+        "chrF":70.6766119311,
+        "chrF++":63.4310442335,
+        "COMET":0.8956742287,
+        "missing_terms":[
+            "framework"
+        ],
+        "missing_symbols":[
+
+        ],
+        "extra_symbols":[
+
+        ],
+        "missing_code":[
+
+        ],
+        "extra_code":[
+
+        ],
+        "number_missing":0,
+        "number_extra":0,
+        "error_type_count":1
+    },
+    {
+        "id":"TR-0023",
+        "category":"software_engineering",
+        "difficulty":"hard",
+        "source":"The frontend sends a GET request to `\/api\/users`. The backend then retrieves the requested records from the database and returns them as JSON.",
+        "reference":"Frontend, `\/api\/users` adresine bir GET isteği gönderir. Ardından backend, istenen kayıtları veri tabanından alır ve JSON formatında döndürür.",
+        "prediction":"Ön uç, \/api\/users adresine bir GET isteği gönderir. Arka uç daha sonra istenen kayıtları veritabanından alır ve JSON olarak döndürür.",
+        "BLEU":34.6725835314,
+        "chrF":68.4712585993,
+        "chrF++":63.9934381508,
+        "COMET":0.9193654656,
+        "missing_terms":[
+            "frontend",
+            "backend"
+        ],
+        "missing_symbols":[
+
+        ],
+        "extra_symbols":[
+
+        ],
+        "missing_code":[
+            "`\/api\/users`"
+        ],
+        "extra_code":[
+
+        ],
+        "number_missing":0,
+        "number_extra":0,
+        "error_type_count":2
+    },
+    {
+        "id":"TR-0025",
+        "category":"software_engineering",
+        "difficulty":"hard",
+        "source":"If `get_user_by_id()` returns `None`, the API should respond with HTTP 404 rather than raising an unhandled exception that results in HTTP 500.",
+        "reference":"`get_user_by_id()` fonksiyonu `None` döndürürse API, HTTP 500 hatasına yol açan yakalanmamış bir istisna oluşturmak yerine HTTP 404 yanıtı vermelidir.",
+        "prediction":"get_user_by_id(), None değerini gönderirse, API HTTP 500 ile sonuçlanan işlenmemiş bir istisnayı yükseltmek yerine HTTP 404 ile yanıt vermelidir.",
+        "BLEU":32.9172396679,
+        "chrF":46.9752512288,
+        "chrF++":43.0075080028,
+        "COMET":0.8336367607,
+        "missing_terms":[
+
+        ],
+        "missing_symbols":[
+
+        ],
+        "extra_symbols":[
+
+        ],
+        "missing_code":[
+            "`get_user_by_id()`",
+            "`None`"
+        ],
+        "extra_code":[
+
+        ],
+        "number_missing":0,
+        "number_extra":0,
+        "error_type_count":1
+    },
+    {
+        "id":"TR-0030",
+        "category":"data_science",
+        "difficulty":"medium",
+        "source":"Data leakage may lead to overly optimistic performance estimates.",
+        "reference":"Data leakage, performans tahminlerinin aşırı iyimser olmasına yol açabilir.",
+        "prediction":"Veri sızıntısı aşırı iyimser performans tahminlerine yol açabilir.",
+        "BLEU":18.7027425545,
+        "chrF":61.7426265408,
+        "chrF++":57.2965066254,
+        "COMET":0.9465409517,
+        "missing_terms":[
+            "data leakage"
+        ],
+        "missing_symbols":[
+
+        ],
+        "extra_symbols":[
+
+        ],
+        "missing_code":[
+
+        ],
+        "extra_code":[
+
+        ],
+        "number_missing":0,
+        "number_extra":0,
+        "error_type_count":1
+    },
+    {
+        "id":"TR-0031",
+        "category":"data_science",
+        "difficulty":"medium",
+        "source":"Feature engineering improved classification accuracy by 4 percentage points.",
+        "reference":"Feature engineering, sınıflandırma doğruluğunu 4 yüzde puan artırdı.",
+        "prediction":"Özellik mühendisliği, sınıflandırma doğruluğunu yüzde 4 puan arttırmıştır.",
+        "BLEU":19.3048697548,
+        "chrF":53.7856797638,
+        "chrF++":51.8811666648,
+        "COMET":0.9258605242,
+        "missing_terms":[
+            "feature engineering"
+        ],
+        "missing_symbols":[
+
+        ],
+        "extra_symbols":[
+
+        ],
+        "missing_code":[
+
+        ],
+        "extra_code":[
+
+        ],
+        "number_missing":0,
+        "number_extra":0,
+        "error_type_count":1
+    },
+    {
+        "id":"TR-0032",
+        "category":"data_science",
+        "difficulty":"medium",
+        "source":"The classification model achieved high precision but relatively low recall.",
+        "reference":"Sınıflandırma modelinin precision değeri yüksek, recall değeri ise nispeten düşüktü.",
+        "prediction":"Sınıflandırma modeli yüksek hassasiyet ama nispeten düşük geri çağırma elde etti.",
+        "BLEU":4.7892322043,
+        "chrF":49.2062697306,
+        "chrF++":41.0732189009,
+        "COMET":0.8273706436,
+        "missing_terms":[
+            "precision",
+            "recall"
+        ],
+        "missing_symbols":[
+
+        ],
+        "extra_symbols":[
+
+        ],
+        "missing_code":[
+
+        ],
+        "extra_code":[
+
+        ],
+        "number_missing":0,
+        "number_extra":0,
+        "error_type_count":1
+    },
+    {
+        "id":"TR-0034",
+        "category":"data_science",
+        "difficulty":"hard",
+        "source":"Although the difference was statistically significant (p < 0.05), its practical importance remains uncertain.",
+        "reference":"Fark istatistiksel olarak anlamlı olsa da (p < 0,05) uygulamada ne ölçüde önemli olduğu hâlâ belirsizdir.",
+        "prediction":"Fark istatistiksel olarak anlamlı olmasına rağmen (p  0.05), pratik önemi belirsizliğini korumaktadır.",
+        "BLEU":16.2197486817,
+        "chrF":47.9417896308,
+        "chrF++":43.7291805545,
+        "COMET":0.9424743056,
+        "missing_terms":[
+
+        ],
+        "missing_symbols":[
+            "<"
+        ],
+        "extra_symbols":[
+
+        ],
+        "missing_code":[
+
+        ],
+        "extra_code":[
+
+        ],
+        "number_missing":0,
+        "number_extra":0,
+        "error_type_count":1
+    }
+]

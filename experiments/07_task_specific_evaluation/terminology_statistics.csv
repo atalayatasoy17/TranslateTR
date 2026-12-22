@@ -1,0 +1,21 @@
+term,expected,preserved,missing,preservation_rate
+learning rate,3,0,3,0.0
+backend,2,0,2,0.0
+dropout,2,0,2,0.0
+fine-tuning,2,0,2,0.0
+frontend,2,0,2,0.0
+machine learning,2,0,2,0.0
+overfitting,2,0,2,0.0
+batch size,1,0,1,0.0
+data leakage,1,0,1,0.0
+deep learning,1,0,1,0.0
+deployment,1,0,1,0.0
+epoch,1,0,1,0.0
+feature engineering,1,0,1,0.0
+framework,1,0,1,0.0
+gradient descent,1,0,1,0.0
+loss function,1,0,1,0.0
+precision,1,0,1,0.0
+recall,1,0,1,0.0
+token,1,0,1,0.0
+API,2,2,0,100.0

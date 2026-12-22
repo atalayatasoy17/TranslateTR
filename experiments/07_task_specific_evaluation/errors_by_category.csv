@@ -1,0 +1,6 @@
+category,samples,applicable,terminology_errors,numerical_errors,symbol_errors,code_errors,samples_with_errors,error_rate,applicable_error_rate
+academic,10,1,0,0,0,0,0,0.0,0.0
+data_science,10,6,3,0,1,0,4,40.0,66.66666666666666
+general,5,0,0,0,0,0,0,0.0,
+machine_learning,15,13,13,0,1,0,13,86.66666666666667,100.0
+software_engineering,10,8,5,0,0,3,7,70.0,87.5

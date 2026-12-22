@@ -1,0 +1,13 @@
+id,category,difficulty,COMET,prediction,missing_terms,missing_symbols,missing_code
+TR-0030,data_science,medium,0.9465409517288208,Veri sızıntısı aşırı iyimser performans tahminlerine yol açabilir.,"('data leakage',)",(),()
+TR-0019,software_engineering,medium,0.9463574886322021,Sunucu veri tabanına bağlanamadığı için dağıtım başarısız oldu.,"('deployment',)",(),()
+TR-0034,data_science,hard,0.9424743056297302,"Fark istatistiksel olarak anlamlı olmasına rağmen (p  0.05), pratik önemi belirsizliğini korumaktadır.",(),"('<',)",()
+TR-0010,machine_learning,medium,0.9264552593231201,Derin öğrenme her zaman geleneksel makine öğrenimi yöntemlerinden daha iyi performans göstermez.,"('deep learning', 'machine learning')",(),()
+TR-0031,data_science,medium,0.9258605241775513,"Özellik mühendisliği, sınıflandırma doğruluğunu yüzde 4 puan arttırmıştır.","('feature engineering',)",(),()
+TR-0012,machine_learning,hard,0.9235155582427979,"Öğrenme oranı  = 0.001 olarak ayarlandığında, model çıkarım gecikmesini artırmadan % 95 doğruluk elde etti.","('learning rate',)","('α', '≥')",()
+TR-0004,machine_learning,medium,0.9229403138160706,"Öğrenme hızının azaltılması model istikrarını artırabilir, ancak aynı zamanda eğitim süresini de artırabilir.","('learning rate',)",(),()
+TR-0018,software_engineering,medium,0.9218610525131226,"API, korunan kaynaklara erişmek için geçerli bir kimlik doğrulama belirteci gerektirir.","('token',)",(),()
+TR-0023,software_engineering,hard,0.9193654656410217,"Ön uç, /api/users adresine bir GET isteği gönderir. Arka uç daha sonra istenen kayıtları veritabanından alır ve JSON olarak döndürür.","('frontend', 'backend')",(),"('`/api/users`',)"
+TR-0002,machine_learning,easy,0.918911337852478,"Makine öğrenme algoritmaları, büyük veri kümelerindeki kalıpları tanımlayabilir.","('machine learning',)",(),()
+TR-0021,software_engineering,medium,0.9145994186401367,Gerekli kütüphaneleri pip install -r requirements.txt çalıştırarak yükleyebilirsiniz.,(),(),"('`pip install -r requirements.txt`',)"
+TR-0006,machine_learning,medium,0.9136295318603516,"20 dönemden sonra eğitim kaybı 0,85'ten 0,12'ye düştü.","('epoch',)",(),()

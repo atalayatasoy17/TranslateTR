@@ -1,0 +1,2 @@
+total_samples,applicable_samples,samples_with_errors,samples_without_detected_errors,overall_error_rate,applicable_error_rate,terminology_errors,numerical_errors,symbol_errors,code_errors,high_comet_samples,high_comet_with_errors
+50,28,24,26,48.0,85.71428571428571,21,0,2,3,33,12

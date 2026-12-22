@@ -1,0 +1,23 @@
+id,category,expected_terms,preserved_terms,missing_terms,expected_count,preserved_count
+TR-0001,machine_learning,"['dropout', 'overfitting']",[],"['dropout', 'overfitting']",2,0
+TR-0002,machine_learning,['machine learning'],[],['machine learning'],1,0
+TR-0003,machine_learning,['learning rate'],[],['learning rate'],1,0
+TR-0004,machine_learning,['learning rate'],[],['learning rate'],1,0
+TR-0005,machine_learning,['batch size'],[],['batch size'],1,0
+TR-0006,machine_learning,['epoch'],[],['epoch'],1,0
+TR-0007,machine_learning,['fine-tuning'],[],['fine-tuning'],1,0
+TR-0009,machine_learning,"['gradient descent', 'loss function']",[],"['gradient descent', 'loss function']",2,0
+TR-0010,machine_learning,"['deep learning', 'machine learning']",[],"['deep learning', 'machine learning']",2,0
+TR-0011,machine_learning,['overfitting'],[],['overfitting'],1,0
+TR-0012,machine_learning,['learning rate'],[],['learning rate'],1,0
+TR-0013,machine_learning,['dropout'],[],['dropout'],1,0
+TR-0015,machine_learning,['fine-tuning'],[],['fine-tuning'],1,0
+TR-0016,software_engineering,"['backend', 'frontend']",[],"['backend', 'frontend']",2,0
+TR-0018,software_engineering,"['API', 'token']",['API'],['token'],2,1
+TR-0019,software_engineering,['deployment'],[],['deployment'],1,0
+TR-0022,software_engineering,['framework'],[],['framework'],1,0
+TR-0023,software_engineering,"['frontend', 'backend']",[],"['frontend', 'backend']",2,0
+TR-0025,software_engineering,['API'],['API'],[],1,1
+TR-0030,data_science,['data leakage'],[],['data leakage'],1,0
+TR-0031,data_science,['feature engineering'],[],['feature engineering'],1,0
+TR-0032,data_science,"['precision', 'recall']",[],"['precision', 'recall']",2,0

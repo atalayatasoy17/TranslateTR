@@ -1,0 +1,8 @@
+case,translation,BLEU,chrF,chrF++
+Perfect,Modellerimizin performansını değerlendirdik.,100.00000000000004,100.0,100.0
+Singular,Modelimizin performansını değerlendirdik.,59.460355750136046,87.18601353793987,83.11122590064205
+Possessive Change,Modellerinizin performansını değerlendirdik.,59.460355750136046,90.93507960484854,85.90964303696974
+Tense Change,Modellerimizin performansını değerlendireceğiz.,35.35533905932737,89.29041930658654,80.51951365847503
+Negation,Modellerimizin performansını değerlendirmedik.,35.35533905932737,92.98038138399863,83.28148914324058
+Synonym,Modellerimizin performansını inceledik.,35.35533905932737,70.18348024244709,66.20863986267481
+Unrelated,Yarın arkadaşlarımızla buluşacağız.,15.97357760615681,7.05867168049269,8.435694693800553

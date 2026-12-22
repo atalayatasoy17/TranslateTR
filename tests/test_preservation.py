@@ -7,8 +7,12 @@ from translatetr.evaluation.preservation import (
     NumericalResult,
     NumericalValue,
     TerminologyResult,
+    evaluate_code_preservation,
+    evaluate_mathematical_symbol_preservation,
     evaluate_numerical_preservation,
     evaluate_terminology,
+    extract_code,
+    extract_mathematical_symbols,
     extract_numbers,
     normalize_number,
 )
@@ -400,3 +404,74 @@ class TestNumericalPreservation:
         )
 
         assert result.exact_match is True
+
+
+@pytest.mark.parametrize(
+    "symbol",
+    list("<>=≤≥≠±×÷−≈≃∑∏∫√∞∂→←⇒αβγλθμσ") + ["<=", ">=", "!=", "==", "->", "=>"],
+)
+def test_math_symbols(symbol):
+    assert extract_mathematical_symbols(f"x {symbol} 5") == [symbol]
+
+
+def test_math_ignores_code():
+    assert extract_mathematical_symbols("α = 1 `x < 2` and ```py\nx ≥ 0\n```") == [
+        "α",
+        "=",
+    ]
+
+
+def test_math_baseline():
+    result = evaluate_mathematical_symbol_preservation(
+        "α = 0.001, ≥ 95%", "= 0.001, %95"
+    )
+    assert result.preserved == ("=",)
+    assert result.missing == ("α", "≥")
+    assert result.preservation_rate == pytest.approx(100 / 3)
+
+
+@pytest.mark.parametrize(
+    "snippet",
+    [
+        "`None`",
+        "`/api/users`",
+        "`pip install -r requirements.txt`",
+        "``a ` b``",
+        "```py\nx = 1\n```",
+    ],
+)
+def test_code_extraction(snippet):
+    assert extract_code(f"Use {snippet} now.") == [snippet]
+
+
+def test_no_cross_line_inline_code():
+    assert extract_code("Missing `end\nUse `None`.") == ["`None`"]
+
+
+@pytest.mark.parametrize("prediction", ["None", "`none`", "` None`", "`None", ""])
+def test_strict_code(prediction):
+    result = evaluate_code_preservation("`None`", prediction)
+    assert result.preservation_rate == 0
+    assert result.exact_match is False
+
+
+@pytest.mark.parametrize(
+    ("evaluate", "a", "b"),
+    [
+        (evaluate_code_preservation, "`a`", "`b`"),
+        (evaluate_mathematical_symbol_preservation, "≥", "<"),
+    ],
+)
+def test_preservation_counts(evaluate, a, b):
+    empty = evaluate("text", "metin")
+    assert empty.exact_match is None
+    assert empty.preservation_rate is None
+    assert evaluate("", a).exact_match is False
+    result = evaluate(f"{a} {a}", f"{a} {b}")
+    assert result.expected_count == result.predicted_count == 2
+    assert result.preserved_count == result.missing_count == result.extra_count == 1
+    assert result.extra == (b,)
+    assert result.missing == (a,)
+    assert result.preservation_rate == 50
+    assert result.exact_match is False
+    assert evaluate(f"{a} {b}", f"{b} {a}").exact_match is True

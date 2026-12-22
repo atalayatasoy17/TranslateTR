@@ -322,3 +322,90 @@ def evaluate_numerical_preservation(
         missing_numbers=tuple(missing.elements()),
         extra_numbers=tuple(extra.elements()),
     )
+
+
+# Backtick-delimited inline snippets and fenced blocks. Keep whitespace intact.
+_CODE = re.compile(
+    r"(?<!`)(?:(?P<fence>`{3,})(?!`)[\s\S]*?(?<!`)(?P=fence)|"
+    r"(?P<inline>`{1,2})(?!`)[^\n]+?(?<!`)(?P=inline))(?!`)"
+)
+_SYMBOL = re.compile(r"<=|>=|!=|==|->|=>|[<>=≤≥≠±×÷−≈≃∑∏∫√∞∂→←⇒Α-ΡΣ-Ωα-ω]")
+
+
+def extract_code(text: str) -> list[str]:
+    """Return backtick-delimited snippets with their delimiters."""
+    return [m.group() for m in _CODE.finditer(text)]
+
+
+def extract_mathematical_symbols(text: str) -> list[str]:
+    """Extract literal operators and Greek letters outside marked code."""
+    return _SYMBOL.findall(_CODE.sub(" ", text))
+
+
+@dataclass(frozen=True)
+class PreservationResult:
+    """Compare items by spelling and multiplicity, ignoring sentence order."""
+
+    expected: tuple[str, ...]
+    predicted: tuple[str, ...]
+
+    @property
+    def preserved(self) -> tuple[str, ...]:
+        return tuple((Counter(self.expected) & Counter(self.predicted)).elements())
+
+    @property
+    def missing(self) -> tuple[str, ...]:
+        return tuple((Counter(self.expected) - Counter(self.predicted)).elements())
+
+    @property
+    def extra(self) -> tuple[str, ...]:
+        return tuple((Counter(self.predicted) - Counter(self.expected)).elements())
+
+    @property
+    def expected_count(self) -> int:
+        return len(self.expected)
+
+    @property
+    def predicted_count(self) -> int:
+        return len(self.predicted)
+
+    @property
+    def preserved_count(self) -> int:
+        return len(self.preserved)
+
+    @property
+    def missing_count(self) -> int:
+        return len(self.missing)
+
+    @property
+    def extra_count(self) -> int:
+        return len(self.extra)
+
+    @property
+    def preservation_rate(self) -> float | None:
+        if not self.expected:
+            return None
+        return 100 * self.preserved_count / self.expected_count
+
+    @property
+    def exact_match(self) -> bool | None:
+        if not self.expected and not self.predicted:
+            return None
+        return not self.missing and not self.extra
+
+
+def evaluate_mathematical_symbol_preservation(
+    source: str, prediction: str
+) -> PreservationResult:
+    """Check symbol counts without inferring the meaning of equations."""
+    return PreservationResult(
+        tuple(extract_mathematical_symbols(source)),
+        tuple(extract_mathematical_symbols(prediction)),
+    )
+
+
+def evaluate_code_preservation(source: str, prediction: str) -> PreservationResult:
+    """Require exact code content and backtick formatting."""
+    return PreservationResult(
+        tuple(extract_code(source)), tuple(extract_code(prediction))
+    )

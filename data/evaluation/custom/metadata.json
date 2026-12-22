@@ -1,0 +1,57 @@
+{
+    "dataset_name": "TranslateTR Custom Evaluation",
+    "version": "1.0.0",
+    "created_at": "2026-12-22T15:35:04.881311+00:00",
+    "split": "dev",
+    "origin": "custom",
+    "languages": {
+        "source": "en",
+        "target": "tr"
+    },
+    "total_samples": 50,
+    "categories": {
+        "machine_learning": 15,
+        "software_engineering": 10,
+        "data_science": 10,
+        "academic": 10,
+        "general": 5
+    },
+    "difficulty_distribution": {
+        "medium": 25,
+        "hard": 15,
+        "easy": 10
+    },
+    "tag_distribution": {
+        "technical_terminology": 31,
+        "semantic_accuracy": 31,
+        "fluency": 15,
+        "modality": 13,
+        "negation": 11,
+        "numerical_accuracy": 11,
+        "context_awareness": 8,
+        "multi_sentence": 8,
+        "long_sentence": 4,
+        "code_preservation": 3,
+        "mathematical_symbols": 2,
+        "idiomatic_expression": 2
+    },
+    "terminology": {
+        "glossary_version": "1.1.0",
+        "glossary_sha256": "76613006ac724e7f713fd1f588cf0f8bb800004acd0a5aa5bab366f580644632",
+        "canonical_terms": 50,
+        "aliases": 22,
+        "samples_with_protected_terms": 22,
+        "total_protected_term_entries": 29,
+        "unique_protected_terms": 20
+    },
+    "integrity": {
+        "algorithm": "SHA-256",
+        "dataset_sha256": "b61dda64a14be3e8294d5add8ee3bf6dbaeea9cfc2c3c002d6cce7edfb9ff88b"
+    },
+    "environment": {
+        "python": "3.12.16",
+        "pandas": "3.1.2"
+    },
+    "intended_use": "development_evaluation_only",
+    "training_allowed": false
+}

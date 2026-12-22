@@ -38,6 +38,10 @@ data/evaluation/*
 !data/processed/.gitkeep
 !data/evaluation/.gitkeep
 !data/evaluation/baseline_samples.json
+!data/evaluation/custom/
+data/evaluation/custom/*
+!data/evaluation/custom/dev.json
+!data/evaluation/custom/metadata.json
 
 # Model artifacts
 artifacts/*

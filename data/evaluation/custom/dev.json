@@ -1,0 +1,892 @@
+[
+    {
+        "id": "TR-0001",
+        "source": "The neural network uses dropout to reduce overfitting.",
+        "reference": "Sinir ağı, overfitting sorununu azaltmak için dropout kullanır.",
+        "category": "machine_learning",
+        "difficulty": "easy",
+        "protected_terms": [
+            "dropout",
+            "overfitting"
+        ],
+        "tags": [
+            "technical_terminology",
+            "semantic_accuracy"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0002",
+        "source": "Machine learning algorithms can identify patterns in large datasets.",
+        "reference": "Machine learning algoritmaları, büyük veri kümelerindeki örüntüleri tespit edebilir.",
+        "category": "machine_learning",
+        "difficulty": "easy",
+        "protected_terms": [
+            "machine learning"
+        ],
+        "tags": [
+            "technical_terminology",
+            "modality"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0003",
+        "source": "The learning rate controls the size of each update.",
+        "reference": "Learning rate, her güncellemenin büyüklüğünü belirler.",
+        "category": "machine_learning",
+        "difficulty": "easy",
+        "protected_terms": [
+            "learning rate"
+        ],
+        "tags": [
+            "technical_terminology",
+            "fluency"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0004",
+        "source": "Reducing the learning rate may improve model stability, but it can also increase training time.",
+        "reference": "Learning rate değerini düşürmek modelin kararlılığını artırabilir ancak eğitim süresini de uzatabilir.",
+        "category": "machine_learning",
+        "difficulty": "medium",
+        "protected_terms": [
+            "learning rate"
+        ],
+        "tags": [
+            "technical_terminology",
+            "modality"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0005",
+        "source": "Increasing the batch size did not improve the accuracy of the model.",
+        "reference": "Batch size değerini artırmak modelin doğruluğunu artırmadı.",
+        "category": "machine_learning",
+        "difficulty": "medium",
+        "protected_terms": [
+            "batch size"
+        ],
+        "tags": [
+            "technical_terminology",
+            "negation"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0006",
+        "source": "After 20 epochs, the training loss decreased from 0.85 to 0.12.",
+        "reference": "20 epoch sonunda eğitim kaybı 0,85'ten 0,12'ye düştü.",
+        "category": "machine_learning",
+        "difficulty": "medium",
+        "protected_terms": [
+            "epoch"
+        ],
+        "tags": [
+            "technical_terminology",
+            "numerical_accuracy"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0007",
+        "source": "Fine-tuning a pre-trained model requires less computational power than training it from scratch.",
+        "reference": "Önceden eğitilmiş bir modele fine-tuning uygulamak, modeli sıfırdan eğitmeye göre daha az hesaplama gücü gerektirir.",
+        "category": "machine_learning",
+        "difficulty": "medium",
+        "protected_terms": [
+            "fine-tuning"
+        ],
+        "tags": [
+            "technical_terminology",
+            "semantic_accuracy"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0008",
+        "source": "The model performed well on the training data but failed to generalize to unseen examples.",
+        "reference": "Model, eğitim verilerinde iyi performans gösterdi ancak daha önce görmediği örneklere genelleme yapamadı.",
+        "category": "machine_learning",
+        "difficulty": "medium",
+        "protected_terms": [],
+        "tags": [
+            "negation",
+            "semantic_accuracy"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0009",
+        "source": "Gradient descent updates the model parameters to minimize the loss function.",
+        "reference": "Gradient descent, loss function değerini en aza indirmek için model parametrelerini günceller.",
+        "category": "machine_learning",
+        "difficulty": "medium",
+        "protected_terms": [
+            "gradient descent",
+            "loss function"
+        ],
+        "tags": [
+            "technical_terminology",
+            "semantic_accuracy"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0010",
+        "source": "Deep learning does not always outperform traditional machine learning methods.",
+        "reference": "Deep learning, geleneksel machine learning yöntemlerinden her zaman daha iyi performans göstermez.",
+        "category": "machine_learning",
+        "difficulty": "medium",
+        "protected_terms": [
+            "deep learning",
+            "machine learning"
+        ],
+        "tags": [
+            "technical_terminology",
+            "negation",
+            "fluency"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0011",
+        "source": "Although the first model achieved higher accuracy on the training data, the second demonstrated better generalization. This suggests that the former may have suffered from overfitting.",
+        "reference": "İlk model eğitim verilerinde daha yüksek doğruluk elde etmesine rağmen ikinci model daha iyi genelleme yaptı. Bu durum, ilk modelde overfitting sorunu yaşanmış olabileceğine işaret ediyor.",
+        "category": "machine_learning",
+        "difficulty": "hard",
+        "protected_terms": [
+            "overfitting"
+        ],
+        "tags": [
+            "context_awareness",
+            "multi_sentence",
+            "technical_terminology",
+            "modality"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0012",
+        "source": "When the learning rate was set to α = 0.001, the model achieved an accuracy of ≥ 95% without increasing inference latency.",
+        "reference": "Learning rate değeri α = 0,001 olarak ayarlandığında model, çıkarım gecikmesi artmadan ≥ %95 doğruluk elde etti.",
+        "category": "machine_learning",
+        "difficulty": "hard",
+        "protected_terms": [
+            "learning rate"
+        ],
+        "tags": [
+            "technical_terminology",
+            "numerical_accuracy",
+            "mathematical_symbols",
+            "negation"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0013",
+        "source": "The researchers applied dropout during training. However, they disabled it during inference to ensure consistent predictions.",
+        "reference": "Araştırmacılar eğitim sırasında dropout kullandı. Ancak tutarlı tahminler elde etmek için çıkarım sırasında bu yöntemi devre dışı bıraktılar.",
+        "category": "machine_learning",
+        "difficulty": "hard",
+        "protected_terms": [
+            "dropout"
+        ],
+        "tags": [
+            "technical_terminology",
+            "context_awareness",
+            "multi_sentence"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0014",
+        "source": "A lower training loss does not necessarily indicate better performance on unseen data, especially when the model has a large number of parameters.",
+        "reference": "Özellikle çok sayıda parametreye sahip modellerde eğitim kaybının daha düşük olması, modelin daha önce görmediği verilerde daha iyi performans göstereceği anlamına her zaman gelmez.",
+        "category": "machine_learning",
+        "difficulty": "hard",
+        "protected_terms": [],
+        "tags": [
+            "semantic_accuracy",
+            "negation",
+            "modality",
+            "long_sentence"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0015",
+        "source": "Fine-tuning improved accuracy by 3.2 percentage points, from 89.4% to 92.6%, while reducing inference latency by approximately 18%.",
+        "reference": "Fine-tuning, doğruluğu 3,2 yüzde puan artırarak %89,4'ten %92,6'ya çıkardı ve çıkarım gecikmesini yaklaşık %18 azalttı.",
+        "category": "machine_learning",
+        "difficulty": "hard",
+        "protected_terms": [
+            "fine-tuning"
+        ],
+        "tags": [
+            "technical_terminology",
+            "numerical_accuracy",
+            "semantic_accuracy",
+            "long_sentence"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0016",
+        "source": "The backend processes requests from the frontend.",
+        "reference": "Backend, frontend tarafından gönderilen istekleri işler.",
+        "category": "software_engineering",
+        "difficulty": "easy",
+        "protected_terms": [
+            "backend",
+            "frontend"
+        ],
+        "tags": [
+            "technical_terminology",
+            "semantic_accuracy"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0017",
+        "source": "The application stores user preferences in a database.",
+        "reference": "Uygulama, kullanıcı tercihlerini bir veri tabanında saklar.",
+        "category": "software_engineering",
+        "difficulty": "easy",
+        "protected_terms": [],
+        "tags": [
+            "technical_terminology",
+            "fluency"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0018",
+        "source": "The API requires a valid authentication token to access protected resources.",
+        "reference": "API, korumalı kaynaklara erişim için geçerli bir kimlik doğrulama token'ı gerektirir.",
+        "category": "software_engineering",
+        "difficulty": "medium",
+        "protected_terms": [
+            "API",
+            "token"
+        ],
+        "tags": [
+            "technical_terminology",
+            "semantic_accuracy"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0019",
+        "source": "The deployment failed because the server could not connect to the database.",
+        "reference": "Sunucu veri tabanına bağlanamadığı için deployment başarısız oldu.",
+        "category": "software_engineering",
+        "difficulty": "medium",
+        "protected_terms": [
+            "deployment"
+        ],
+        "tags": [
+            "technical_terminology",
+            "negation",
+            "semantic_accuracy"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0020",
+        "source": "The new caching mechanism reduced the average response time from 240 ms to 85 ms.",
+        "reference": "Yeni önbellekleme mekanizması, ortalama yanıt süresini 240 ms'den 85 ms'ye düşürdü.",
+        "category": "software_engineering",
+        "difficulty": "medium",
+        "protected_terms": [],
+        "tags": [
+            "numerical_accuracy",
+            "semantic_accuracy"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0021",
+        "source": "You can install the required libraries by running `pip install -r requirements.txt`.",
+        "reference": "Gerekli kütüphaneleri `pip install -r requirements.txt` komutunu çalıştırarak kurabilirsiniz.",
+        "category": "software_engineering",
+        "difficulty": "medium",
+        "protected_terms": [],
+        "tags": [
+            "code_preservation",
+            "technical_terminology",
+            "fluency"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0022",
+        "source": "Updating the framework may introduce compatibility issues with older libraries.",
+        "reference": "Framework güncellemesi, eski kütüphanelerle uyumluluk sorunlarına yol açabilir.",
+        "category": "software_engineering",
+        "difficulty": "medium",
+        "protected_terms": [
+            "framework"
+        ],
+        "tags": [
+            "technical_terminology",
+            "modality",
+            "semantic_accuracy"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0023",
+        "source": "The frontend sends a GET request to `/api/users`. The backend then retrieves the requested records from the database and returns them as JSON.",
+        "reference": "Frontend, `/api/users` adresine bir GET isteği gönderir. Ardından backend, istenen kayıtları veri tabanından alır ve JSON formatında döndürür.",
+        "category": "software_engineering",
+        "difficulty": "hard",
+        "protected_terms": [
+            "frontend",
+            "backend"
+        ],
+        "tags": [
+            "technical_terminology",
+            "context_awareness",
+            "multi_sentence",
+            "code_preservation"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0024",
+        "source": "Although authentication confirms the identity of a user, it does not necessarily grant access to every resource. Authorization determines which resources the user is allowed to access.",
+        "reference": "Kimlik doğrulama, kullanıcının kimliğini teyit etse de her kaynağa erişim hakkı sağlamayabilir. Kullanıcının hangi kaynaklara erişebileceğini yetkilendirme belirler.",
+        "category": "software_engineering",
+        "difficulty": "hard",
+        "protected_terms": [],
+        "tags": [
+            "technical_terminology",
+            "context_awareness",
+            "negation",
+            "modality",
+            "multi_sentence"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0025",
+        "source": "If `get_user_by_id()` returns `None`, the API should respond with HTTP 404 rather than raising an unhandled exception that results in HTTP 500.",
+        "reference": "`get_user_by_id()` fonksiyonu `None` döndürürse API, HTTP 500 hatasına yol açan yakalanmamış bir istisna oluşturmak yerine HTTP 404 yanıtı vermelidir.",
+        "category": "software_engineering",
+        "difficulty": "hard",
+        "protected_terms": [
+            "API"
+        ],
+        "tags": [
+            "technical_terminology",
+            "code_preservation",
+            "numerical_accuracy",
+            "semantic_accuracy",
+            "long_sentence"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0026",
+        "source": "The dataset contains missing values and several outliers.",
+        "reference": "Veri kümesinde eksik değerler ve birkaç aykırı değer bulunuyor.",
+        "category": "data_science",
+        "difficulty": "easy",
+        "protected_terms": [],
+        "tags": [
+            "technical_terminology",
+            "semantic_accuracy"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0027",
+        "source": "The mean is greater than the median.",
+        "reference": "Aritmetik ortalama medyandan büyüktür.",
+        "category": "data_science",
+        "difficulty": "easy",
+        "protected_terms": [],
+        "tags": [
+            "technical_terminology",
+            "semantic_accuracy"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0028",
+        "source": "The standard deviation decreased from 4.8 to 2.3 after removing the outliers.",
+        "reference": "Aykırı değerler çıkarıldıktan sonra standart sapma 4,8'den 2,3'e düştü.",
+        "category": "data_science",
+        "difficulty": "medium",
+        "protected_terms": [],
+        "tags": [
+            "technical_terminology",
+            "numerical_accuracy"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0029",
+        "source": "A strong correlation between two variables does not imply causation.",
+        "reference": "İki değişken arasında güçlü bir korelasyon olması, aralarında nedensellik ilişkisi bulunduğu anlamına gelmez.",
+        "category": "data_science",
+        "difficulty": "medium",
+        "protected_terms": [],
+        "tags": [
+            "semantic_accuracy",
+            "negation"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0030",
+        "source": "Data leakage may lead to overly optimistic performance estimates.",
+        "reference": "Data leakage, performans tahminlerinin aşırı iyimser olmasına yol açabilir.",
+        "category": "data_science",
+        "difficulty": "medium",
+        "protected_terms": [
+            "data leakage"
+        ],
+        "tags": [
+            "technical_terminology",
+            "modality"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0031",
+        "source": "Feature engineering improved classification accuracy by 4 percentage points.",
+        "reference": "Feature engineering, sınıflandırma doğruluğunu 4 yüzde puan artırdı.",
+        "category": "data_science",
+        "difficulty": "medium",
+        "protected_terms": [
+            "feature engineering"
+        ],
+        "tags": [
+            "technical_terminology",
+            "numerical_accuracy",
+            "semantic_accuracy"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0032",
+        "source": "The classification model achieved high precision but relatively low recall.",
+        "reference": "Sınıflandırma modelinin precision değeri yüksek, recall değeri ise nispeten düşüktü.",
+        "category": "data_science",
+        "difficulty": "medium",
+        "protected_terms": [
+            "precision",
+            "recall"
+        ],
+        "tags": [
+            "technical_terminology",
+            "semantic_accuracy",
+            "fluency"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0033",
+        "source": "The estimated mean was 24.6, with a 95% confidence interval ranging from 22.1 to 27.1.",
+        "reference": "Tahmini ortalama 24,6 olarak hesaplandı. %95 güven aralığının alt sınırı 22,1, üst sınırı ise 27,1 idi.",
+        "category": "data_science",
+        "difficulty": "hard",
+        "protected_terms": [],
+        "tags": [
+            "technical_terminology",
+            "numerical_accuracy",
+            "semantic_accuracy"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0034",
+        "source": "Although the difference was statistically significant (p < 0.05), its practical importance remains uncertain.",
+        "reference": "Fark istatistiksel olarak anlamlı olsa da (p < 0,05) uygulamada ne ölçüde önemli olduğu hâlâ belirsizdir.",
+        "category": "data_science",
+        "difficulty": "hard",
+        "protected_terms": [],
+        "tags": [
+            "semantic_accuracy",
+            "mathematical_symbols",
+            "numerical_accuracy",
+            "modality"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0035",
+        "source": "Two regression models were evaluated. The first produced lower prediction errors, whereas the second was less sensitive to outliers. Neither model consistently outperformed the other.",
+        "reference": "İki regresyon modeli değerlendirildi. İlk modelin tahmin hataları daha düşükken ikinci model aykırı değerlere daha az duyarlıydı. Modellerin hiçbiri diğerine karşı sürekli üstünlük sağlayamadı.",
+        "category": "data_science",
+        "difficulty": "hard",
+        "protected_terms": [],
+        "tags": [
+            "technical_terminology",
+            "context_awareness",
+            "multi_sentence",
+            "negation",
+            "semantic_accuracy"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0036",
+        "source": "The results are presented in Table 3.",
+        "reference": "Sonuçlar Tablo 3'te sunulmuştur.",
+        "category": "academic",
+        "difficulty": "easy",
+        "protected_terms": [],
+        "tags": [
+            "numerical_accuracy",
+            "fluency"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0037",
+        "source": "Further research is required to confirm these findings.",
+        "reference": "Bu bulguları doğrulamak için daha fazla araştırma yapılması gerekmektedir.",
+        "category": "academic",
+        "difficulty": "easy",
+        "protected_terms": [],
+        "tags": [
+            "semantic_accuracy",
+            "fluency"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0038",
+        "source": "The findings suggest that the proposed method may improve computational efficiency.",
+        "reference": "Bulgular, önerilen yöntemin hesaplama verimliliğini artırabileceğine işaret etmektedir.",
+        "category": "academic",
+        "difficulty": "medium",
+        "protected_terms": [],
+        "tags": [
+            "modality",
+            "semantic_accuracy"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0039",
+        "source": "The experiment was repeated five times to ensure the reliability of the results.",
+        "reference": "Sonuçların güvenilirliğini sağlamak amacıyla deney beş kez tekrarlanmıştır.",
+        "category": "academic",
+        "difficulty": "medium",
+        "protected_terms": [],
+        "tags": [
+            "numerical_accuracy",
+            "fluency"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0040",
+        "source": "Previous studies have primarily focused on the computational cost of training large models.",
+        "reference": "Önceki çalışmalar ağırlıklı olarak büyük modellerin eğitimindeki hesaplama maliyetine odaklanmıştır.",
+        "category": "academic",
+        "difficulty": "medium",
+        "protected_terms": [],
+        "tags": [
+            "semantic_accuracy",
+            "fluency"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0041",
+        "source": "The observed improvement cannot be attributed solely to the increase in dataset size.",
+        "reference": "Gözlemlenen iyileşme yalnızca veri kümesinin büyümesine bağlanamaz.",
+        "category": "academic",
+        "difficulty": "medium",
+        "protected_terms": [],
+        "tags": [
+            "negation",
+            "semantic_accuracy",
+            "technical_terminology"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0042",
+        "source": "To the best of our knowledge, this is the first study to evaluate both approaches under identical experimental conditions.",
+        "reference": "Bildiğimiz kadarıyla bu çalışma, her iki yaklaşımı aynı deney koşullarında değerlendiren ilk çalışmadır.",
+        "category": "academic",
+        "difficulty": "medium",
+        "protected_terms": [],
+        "tags": [
+            "modality",
+            "fluency",
+            "semantic_accuracy"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0043",
+        "source": "Although the proposed approach yielded promising results, the limited sample size prevents us from drawing definitive conclusions about its effectiveness.",
+        "reference": "Önerilen yaklaşım umut verici sonuçlar vermiş olsa da örneklem büyüklüğünün sınırlı olması, yaklaşımın etkililiği konusunda kesin sonuçlara varmamızı engellemektedir.",
+        "category": "academic",
+        "difficulty": "hard",
+        "protected_terms": [],
+        "tags": [
+            "modality",
+            "semantic_accuracy",
+            "long_sentence"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0044",
+        "source": "Several factors may have influenced the results. Among them, differences in data quality appear to have had the greatest impact.",
+        "reference": "Sonuçları çeşitli faktörler etkilemiş olabilir. Bu faktörler arasında en büyük etkiyi veri kalitesindeki farklılıkların yarattığı görülmektedir.",
+        "category": "academic",
+        "difficulty": "hard",
+        "protected_terms": [],
+        "tags": [
+            "context_awareness",
+            "multi_sentence",
+            "modality"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0045",
+        "source": "The absence of statistically significant evidence does not necessarily imply that the proposed intervention had no effect. A larger study may be needed to detect smaller effects.",
+        "reference": "İstatistiksel olarak anlamlı bir kanıt bulunmaması, önerilen müdahalenin hiçbir etkisi olmadığı anlamına gelmeyebilir. Daha küçük etkileri tespit etmek için daha büyük bir araştırma gerekebilir.",
+        "category": "academic",
+        "difficulty": "hard",
+        "protected_terms": [],
+        "tags": [
+            "negation",
+            "modality",
+            "semantic_accuracy",
+            "context_awareness",
+            "multi_sentence"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0046",
+        "source": "I forgot to bring my umbrella this morning.",
+        "reference": "Bu sabah şemsiyemi yanıma almayı unuttum.",
+        "category": "general",
+        "difficulty": "easy",
+        "protected_terms": [],
+        "tags": [
+            "fluency",
+            "semantic_accuracy"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0047",
+        "source": "She was about to leave when the phone rang.",
+        "reference": "Tam çıkmak üzereyken telefon çaldı.",
+        "category": "general",
+        "difficulty": "medium",
+        "protected_terms": [],
+        "tags": [
+            "fluency",
+            "semantic_accuracy"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0048",
+        "source": "We had to call off the meeting because several participants were unavailable.",
+        "reference": "Bazı katılımcılar müsait olmadığı için toplantıyı iptal etmek zorunda kaldık.",
+        "category": "general",
+        "difficulty": "medium",
+        "protected_terms": [],
+        "tags": [
+            "idiomatic_expression",
+            "semantic_accuracy",
+            "fluency"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0049",
+        "source": "Learning a new language takes time, but it is worth the effort.",
+        "reference": "Yeni bir dil öğrenmek zaman alır ama harcanan çabaya değer.",
+        "category": "general",
+        "difficulty": "medium",
+        "protected_terms": [],
+        "tags": [
+            "idiomatic_expression",
+            "fluency"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    },
+    {
+        "id": "TR-0050",
+        "source": "Tom offered to help David with the project. The latter accepted the offer, even though he had initially planned to complete it on his own.",
+        "reference": "Tom, David'e projede yardım etmeyi teklif etti. David başlangıçta projeyi tek başına tamamlamayı planlamış olsa da teklifi kabul etti.",
+        "category": "general",
+        "difficulty": "hard",
+        "protected_terms": [],
+        "tags": [
+            "context_awareness",
+            "multi_sentence",
+            "semantic_accuracy",
+            "fluency"
+        ],
+        "origin": "custom",
+        "source_dataset": null,
+        "source_id": null,
+        "source_version": null
+    }
+]

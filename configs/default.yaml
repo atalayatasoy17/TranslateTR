@@ -8,7 +8,7 @@ translation:
   target_language: tr
 
 model:
-  name: null
+  name: Helsinki-NLP/opus-mt-tc-big-en-tr
   device: auto
 
 inference:

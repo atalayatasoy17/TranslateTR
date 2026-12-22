@@ -279,13 +279,25 @@ class TerminologyMatcher:
 
         return patterns
 
+    @staticmethod
+    def _mask_inline_code(text: str) -> str:
+        """Mask inline code while preserving character offsets."""
+
+        return re.sub(
+            r"`[^`\n]+`",
+            lambda match: " " * len(match.group()),
+            text,
+        )
+
     def find_matches(self, text: str) -> list[TermMatch]:
         """Find non-overlapping terminology matches."""
 
         candidates = []
 
+        masked_text = self._mask_inline_code(text)
+
         for term, domain, policy, pattern in self.patterns:
-            for match in pattern.finditer(text):
+            for match in pattern.finditer(masked_text):
                 candidates.append(
                     TermMatch(
                         term=term,

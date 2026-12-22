@@ -27,7 +27,6 @@ type Origin = Literal[
     "public",
     "custom",
 ]
-
 type Tag = Literal[
     "technical_terminology",
     "semantic_accuracy",
@@ -40,6 +39,7 @@ type Tag = Literal[
     "long_sentence",
     "multi_sentence",
     "mathematical_symbols",
+    "code_preservation",
 ]
 
 

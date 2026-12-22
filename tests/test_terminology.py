@@ -412,3 +412,37 @@ def test_all_registered_aliases(glossary, matcher):
             assert len(matches) == 1, alias
             assert matches[0].term == canonical
             assert matches[0].matched_text == alias
+
+
+def test_ignore_inline_code(matcher):
+    text = "The frontend calls `/api/users` through the backend."
+
+    assert matcher.extract_protected_terms(text) == [
+        "frontend",
+        "backend",
+    ]
+
+
+def test_inline_code_preserves_offsets(matcher):
+    text = "Call `/api/users` from the backend."
+
+    matches = matcher.find_matches(text)
+
+    assert len(matches) == 1
+    assert matches[0].term == "backend"
+    assert matches[0].start == text.index("backend")
+
+
+def test_terminology_outside_inline_code(matcher):
+    text = "The API returns data from `/api/users`."
+
+    matches = matcher.find_matches(text)
+
+    assert len(matches) == 1
+    assert matches[0].term == "API"
+
+
+def test_only_inline_code(matcher):
+    text = "`API` and `token`"
+
+    assert matcher.find_matches(text) == []

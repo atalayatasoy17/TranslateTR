@@ -1,0 +1,4 @@
+name,dataset_id,domain,license,languages,downloads,likes,gated,repository_size_mib,revision,status
+dergipark,musapeker/dergipark-tr-en-abstracts,academic,cc-by-nc-sa-4.0,"['tr', 'en']",252,0,False,187.6776123046875,99db31b5de3f6230f1131dc4ff0afdf7b3dc32b7,available
+tatoeba,beratcmn/tatoeba-tr-en,general,cc-by-2.0,"['tr', 'en']",136,4,False,62.35656547546387,44f4536ad52df672c054393a76c0649a7692f501,available
+filtered_parallel,imrunya/en-tr-parallel-filtered-25m,mixed,other,"['en', 'tr']",106,1,manual,2307.8383178710938,82767260a12d36c10e2392bc46bc5d1045b4d5a8,available

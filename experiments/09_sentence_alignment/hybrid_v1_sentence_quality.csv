@@ -1,0 +1,10 @@
+index,en,tr
+total_sentences,14915.0,14884.0
+empty_sentences,0.0,0.0
+one_word,14.0,22.0
+under_3_words,18.0,43.0
+under_5_words,38.0,111.0
+over_50_words,260.0,127.0
+over_100_words,5.0,3.0
+short_percentage,0.12068387529332886,0.2889008331093792
+long_percentage,0.03352329869259135,0.020155872077398548

@@ -1,0 +1,3 @@
+version,documents,english_sentences,turkish_sentences,equal_count_documents,different_count_documents,equal_count_percentage,mean_absolute_difference,total_absolute_difference,maximum_difference
+Hybrid V2,1736,14911,14797,1171,565,67.45391705069125,0.5184331797235023,900,9
+Hybrid V3,1736,15257,15162,1233,503,71.02534562211981,0.44182027649769584,767,8

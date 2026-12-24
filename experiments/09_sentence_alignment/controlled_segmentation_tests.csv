@@ -1,0 +1,9 @@
+case,language,expected,naive_count,hybrid_v1_count,naive_correct,hybrid_v1_correct
+English abbreviation,en,2,3,2,False,True
+Turkish abbreviation,tr,2,4,2,False,True
+Decimal numbers,en,2,2,2,True,True
+Academic citation,en,2,3,2,False,True
+English examples,en,2,3,2,False,True
+Figure reference,en,2,3,2,False,True
+Mathematical expression,en,2,2,2,True,True
+Turkish geographical abbreviation,tr,2,3,2,False,True

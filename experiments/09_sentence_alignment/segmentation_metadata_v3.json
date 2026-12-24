@@ -1,0 +1,46 @@
+{
+    "stage": "sentence_segmentation",
+    "created_at": "2026-12-23T12:21:09.349938+00:00",
+    "input": {
+        "filename": "technical_candidates.jsonl",
+        "sha256": "6623fb3bfc91af2174575f91e816f7ef6bdc077df130c3dd8673d66d7bbebe7e",
+        "documents": 1736
+    },
+    "output": {
+        "filename": "segmented_documents_v3.jsonl",
+        "sha256": "7cc36b623c7489fd1802c5a8c99bd8e01df9d5bdd4c6aedb50c9cada806e4beb",
+        "documents": 1736,
+        "english_sentences": 15257,
+        "turkish_sentences": 15162
+    },
+    "segmentation": {
+        "method": "normalized_hybrid_v3",
+        "english": "pysbd",
+        "turkish": "custom_regex_v2",
+        "unicode_normalization": "NFC",
+        "html_entity_decoding": true,
+        "equal_count_documents": 1233,
+        "equal_count_percentage": 71.02534562211981,
+        "missing_whitespace_repair": true,
+        "protected_expressions": [
+            "Stability.AI",
+            "Doç.Dr.",
+            "Prof.Dr.",
+            "Node.Js"
+        ],
+        "english_spaces_added": 346,
+        "turkish_spaces_added": 365
+    },
+    "validation": {
+        "english_reconstruction_errors": 0,
+        "turkish_reconstruction_errors": 0
+    },
+    "environment": {
+        "python": "3.12.16",
+        "pysbd": "0.3.4",
+        "pandas": "3.1.2",
+        "numpy": "2.5.5"
+    },
+    "aligned": false,
+    "training_ready": false
+}

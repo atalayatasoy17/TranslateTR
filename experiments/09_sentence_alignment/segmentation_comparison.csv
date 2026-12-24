@@ -1,0 +1,4 @@
+method,english_sentences,turkish_sentences,short_english,short_turkish,long_english,long_turkish,equal_documents,equal_percentage,mean_absolute_difference
+Naive Regex,14875,14894,28,45,9,3,1138,65.55299539170507,0.5351382488479263
+Hybrid V1,14915,14884,18,43,5,3,1123,64.68894009216591,0.5731566820276498
+Normalized Hybrid V2,14911,14797,14,14,5,2,1171,67.45391705069125,0.5184331797235023
